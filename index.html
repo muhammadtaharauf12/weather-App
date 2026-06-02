@@ -1,0 +1,99 @@
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skye — Weather</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&amp;family=DM+Sans:ital,wght@0,300;0,400;1,300&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="bg-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <div class="app">
+
+    <header class="app-header">
+      <div class="logo">☁ SKYE</div>
+      <div class="tagline">real-time weather</div>
+    </header>
+
+    <div class="search-wrapper">
+      <div class="search-box">
+        <span class="search-icon">⌕</span>
+        <input type="text" id="cityInput" placeholder="Enter city name…" autocomplete="off">
+        <button id="searchBtn">Search</button>
+      </div>
+    </div>
+
+    <!-- Loader -->
+    <div class="loader hidden" id="loader">
+      <div class="spinner"></div>
+      <p>Fetching weather data…</p>
+    </div>
+
+    <!-- Error -->
+    <div class="error-card hidden" id="errorCard">
+      <div class="error-icon">✕</div>
+      <p id="errorMsg">City not found. Please try again.</p>
+    </div>
+
+    <!-- Weather Card -->
+    <div class="weather-card hidden" id="weatherCard">
+
+      <div class="card-top">
+        <div class="location-block">
+          <h1 class="city-name" id="cityName">—</h1>
+          <p class="country" id="countryName">—</p>
+        </div>
+        <div class="weather-icon-block">
+          <img id="weatherIcon" src="" alt="weather icon">
+          <p class="condition" id="condition">—</p>
+        </div>
+      </div>
+
+      <div class="temp-display">
+        <span class="temp-value" class="tempValue">—</span>
+        <span class="temp-unit">°C</span>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-icon">💧</div>
+          <div class="stat-label">Humidity</div>
+          <div class="stat-value" id="humidity">—</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">🌬</div>
+          <div class="stat-label">Wind</div>
+          <div class="stat-value" id="windSpeed">—</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">👁</div>
+          <div class="stat-label">Visibility</div>
+          <div class="stat-value" id="visibility">—</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">🌡</div>
+          <div class="stat-label">Feels like</div>
+          <div class="stat-value" id="feelsLike">—</div>
+        </div>
+      </div>
+
+      <div class="card-footer">
+        <span id="dateTime">—</span>
+        <span class="badge" id="weatherBadge">—</span>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="index.js"></script>
+
+
+</body></html>
